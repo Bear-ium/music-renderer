@@ -1,0 +1,73 @@
+title Starlight Drift
+tempo 92
+time 4/4
+reverb 0.35
+humanize 0.006
+
+# Form: intro (4 bars), A (8), B (8), outro (4). Key A minor.
+# Every track below plays all four sections in order, so all end together.
+
+track piano instrument=piano vol=105 pan=-0.15 reverb=0.4
+!mf
+# intro: Am F C G
+A2/8 E3 A3 C4 E4 C4 A3 E3 | F2/8 C3 F3 A3 C4 A3 F3 C3 | C3/8 G3 C4 E4 G4 E4 C4 G3 | G2/8 D3 G3 B3 D4 B3 G3 D3 |
+# A: the same four bars twice
+x2( A2/8 E3 A3 C4 E4 C4 A3 E3 | F2/8 C3 F3 A3 C4 A3 F3 C3 | C3/8 G3 C4 E4 G4 E4 C4 G3 | G2/8 D3 G3 B3 D4 B3 G3 D3 | )
+# B: rhythmic chords, F G Am Em F G Am E
+!f
+{F}/4. {F}/4. {F}/4 | {G}/4. {G}/4. {G}/4 | {Am}/4. {Am}/4. {Am}/4 | {Em}/4. {Em}/4. {Em}/4 |
+{F}/4. {F}/4. {F}/4 | {G}/4. {G}/4. {G}/4 | {Am}/4. {Am}/4. {Am}/4 | {E}/4. {E}/4. {E}/4 |
+# outro
+!mf
+F2/8 C3 F3 A3 C4 A3 F3 C3 | G2/8 D3 G3 B3 D4 B3 G3 D3 | A2/8 E3 A3 C4 E4 C4 A3 E3 | [A2 E3 A3 E4 A4]/1 |
+
+track bass instrument="Electric Bass Finger" vol=95 pan=0.0 reverb=0.1
+!mf
+x4( r/1 )
+x2( A2/4. A2/8 E2/4 A2/4 | F2/4. F2/8 C3/4 F2/4 | C3/4. C3/8 G2/4 C3/4 | G2/4. G2/8 D3/4 G2/4 | )
+F2/8 F2 F3 F2 F2 F2 F3 F2 | G2/8 G2 G3 G2 G2 G2 G3 G2 | A2/8 A2 A3 A2 A2 A2 A3 A2 | E2/8 E2 E3 E2 E2 E2 E3 E2 |
+F2/8 F2 F3 F2 F2 F2 F3 F2 | G2/8 G2 G3 G2 G2 G2 G3 G2 | A2/8 A2 A3 A2 A2 A2 A3 A2 | E2/8 E2 E3 E2 E2 E2 E3 E2 |
+F2/1 | G2/1 | A2/1 | A2/1 |
+
+track pad instrument="String Ensemble 1" vol=85 pan=0.0 reverb=0.5
+!mp
+r/1 r/1 {C}/1 {G}/1 |
+x2( {Am7}/1 {Fmaj7}/1 {Cmaj7}/1 {G6}/1 | )
+!mp
+{Fmaj7}/1 {G}/1 {Am7}/1 {Em7}/1 | {Fmaj7}/1 {G}/1 {Am7}/1 {E7}/1 |
+{Fmaj7}/1 {G}/1 {Am7}/1 {Am}/1 |
+
+track flute instrument=flute vol=95 pan=0.2 reverb=0.45
+!mf
+x4( r/1 )
+E5/2 C5/4 D5/4 | C5/2. A4/4 | G4/4 C5/4 E5/4 G5/4 | D5/4 B4/4 G4/2 |
+E5/4. D5/8 C5/4 E5/4 | A5/2 G5/4 F5/4 | E5/4 G5/4 E5/4 D5/4 | D5/1 |
+x12( r/1 )
+
+track violin instrument=violin vol=92 pan=-0.2 reverb=0.45
+!mf
+x12( r/1 )
+A4/4. C5/8 F5/2 | G5/4. D5/8 B4/2 | C5/4 E5/4 A5/2 | G5/4. F#5/8 E5/2 |
+A5/4. G5/8 F5/4 C5/4 | B5/4. A5/8 G5/4 D5/4 | E5/4 A5/4 C6/4 B5/4 | B5/2 G#5/2 |
+r/1 r/1 E5/2 C5/2 | A4/1 |
+
+track arp instrument=synth:pluck vol=70 pan=0.35 reverb=0.5
+!mf
+x12( r/1 )
+x4( F4/16 A4 C5 A4 ) | x4( G4/16 B4 D5 B4 ) | x4( A4/16 C5 E5 C5 ) | x4( G4/16 B4 E5 B4 ) |
+x4( F4/16 A4 C5 A4 ) | x4( G4/16 B4 D5 B4 ) | x4( A4/16 C5 E5 C5 ) | x4( G#4/16 B4 E5 B4 ) |
+x4( F4/16 A4 C5 A4 ) | x4( G4/16 B4 D5 B4 ) | A4/4 C5/4 E5/4 A5/4 | A5/2 r/2 |
+
+track drums instrument=drums kit=standard vol=80 pan=0.0 reverb=0.25
+!mp
+x4( r/1 )
+x4( x8( hat/8 ) | )
+!mf
+x4( [kick hat]/8 hat [rim hat] hat [kick hat] hat [rim hat] hat | )
+x7( [kick hat]/8 hat [snare hat] hat [kick hat] [kick hat] [snare hat] hat | )
+[kick hat]/8 hat [snare hat] hat snare/16 snare snare snare tomhigh tommid tomlow kick |
+[crash kick]/2 r/2 | r/1 | r/1 | r/1 |
+
+track fx instrument=sfx vol=70 pan=0.0 reverb=0.3
+x23( r/1 )
+r/2 sparkle/2 |

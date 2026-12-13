@@ -1,0 +1,27 @@
+title Chiptune Demo
+tempo 140
+time 4/4
+reverb 0.15
+
+# Uses only the built-in synths, an 808 drum kit and a sound effect.
+
+track lead instrument=synth:pulse duty=0.25 vibrato=12 vol=85 pan=0.2 reverb=0.2
+!mf
+A4/8 C5 E5 A5 E5 C5 E5 C5 | A4/8 C5 F5 A5 F5 C5 F5 C5 | G4/8 C5 E5 G5 E5 C5 E5 C5 | G4/8 B4 D5 G5 D5 B4 D5 B4 |
+E5/4 A5/4 G5/4 E5/4 | F5/4 A5/4 C6/4 A5/4 | E5/4 G5/4 C6/4 G5/4 | D5/2 G5/2 |
+
+track bass instrument=synth:triangle vol=100 pan=-0.1 reverb=0.05
+!f
+x2( x8( A2/8 ) | x8( F2/8 ) | x8( C3/8 ) | x8( G2/8 ) | )
+
+track chords instrument=synth:saw detune=9 attack=0.05 release=0.3 vol=45 pan=-0.3 reverb=0.3
+!p
+x2( {Am}/1 {F}/1 {C}/1 {G}/1 | )
+
+track drums instrument=drums kit=808 vol=90
+!mf
+x8( [kick hat]/8 hat [snare hat] hat [kick hat] hat [snare hat] [kick hat] | )
+
+track fx instrument=sfx vol=80
+x7( r/1 )
+r/2 coin/4 r/4 |
