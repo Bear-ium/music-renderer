@@ -2,7 +2,7 @@
 
 A Claude skill, and also a stand-alone command-line tool, that turns text scores into music and sound effects.
 
-- Real instrument sounds from a bundled free SoundFont (GeneralUser GS)
+- Real instrument sounds from the free GeneralUser GS SoundFont (downloaded by `scripts/setup.sh`)
 - Built-in synths and sound-effect presets
 - Output: WAV, MP3, MIDI and a piano-roll picture
 
@@ -17,6 +17,7 @@ Upload or install this folder as a skill (the folder name and the `name:` in `SK
 ```bash
 pip install -r requirements.txt
 pip install --no-deps tinysoundfont      # easiest SoundFont player, no system library needed
+bash scripts/setup.sh                      # or run this to do all of the above and fetch the SoundFont
 python -m musicrender doctor               # shows what is installed
 python -m musicrender render scores/starlight_drift.sheet
 ```
@@ -41,7 +42,7 @@ The score format is documented in `reference/score-format.md`.
 | `SKILL.md` | Instructions for Claude |
 | `reference/score-format.md` | Full score format |
 | `musicrender/` | The Python package (parser, synths, renderer, exporters) |
-| `soundfonts/` | GeneralUser GS SoundFont (32 MB) and its licence |
+| `soundfonts/` | Licence for GeneralUser GS; `setup.sh` downloads the 32 MB `.sf2` here |
 | `scores/` | Two example scores |
 | `scripts/setup.sh` | Installs dependencies and runs the doctor check |
 

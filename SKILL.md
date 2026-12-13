@@ -13,7 +13,7 @@ All commands run from the folder that contains this SKILL.md (call it the skill 
 
 ## Workflow
 
-1. **Set up once per session.** Run `bash scripts/setup.sh`. It installs the Python packages and prints a `doctor` report. At least one SoundFont player must be listed as `ok`. MP3 needs ffmpeg; without it deliver WAV and say so.
+1. **Set up once per session.** Run `bash scripts/setup.sh`. It installs the Python packages, downloads the SoundFont (about 32 MB, first run only, needs git and internet access) and prints a `doctor` report. At least one SoundFont player must be listed as `ok`. MP3 needs ffmpeg; without it deliver WAV and say so.
 2. **Decide the brief.** Mood, tempo, length, instruments, key. If the request is vague, pick sensible defaults and state them; do not interrogate the user for a short piece.
 3. **Write the score** to a `.sheet` file in the working directory. Format summary below, full detail in `reference/score-format.md`. Read that file before writing anything unusual (tempo changes, slash chords, ties).
 4. **Check it.** `python3 -m musicrender check my.sheet`. Fix every warning: they mean a bar has the wrong number of beats or a track ends early, and the song will drift out of sync.
